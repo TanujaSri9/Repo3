@@ -1,0 +1,9 @@
+       Student Portal
+
+Name      :   K.Tanuja Sri
+Course    :   BCA
+Email     :   tanuja@gmail.com
+phone no  :   987654321
+Address   :   Andhrapradesh, India
+College   :   Aditya Degree College
+CGPA      :   9.1
